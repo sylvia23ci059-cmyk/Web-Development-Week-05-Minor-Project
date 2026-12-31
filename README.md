@@ -19,7 +19,7 @@ Week 05 Minor Project (Web Development) — Built with **React.js**, **Redux Too
 1. Open the extracted folder in VS Code.
 2. Open the terminal (`Ctrl + ~`) and run:
    ```bash
-   npm install
+   npm run setup
    npm run dev
    ```
 3. Open the local URL shown in the terminal (usually `http://localhost:5173`).
